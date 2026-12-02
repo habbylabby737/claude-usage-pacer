@@ -6,7 +6,7 @@ description: Meter and pace Claude plan usage (5-hour and weekly limits). Use at
 # Usage Pacer
 
 Goal: use as much of the plan as possible before each reset without hitting the limit.
-Default ceiling is 90% of both the 5-hour and weekly windows, leaving 10% headroom for
+Default ceiling is 95% of both the 5-hour and weekly windows, leaving 5% headroom for
 surprises and unrelated use.
 
 ## Check usage
@@ -57,8 +57,8 @@ Set environment variables to change the defaults:
 
 | Variable | Default | Meaning |
 |---|---|---|
-| `PACER_CAP_5H` | 90 | Ceiling for the 5-hour window, percent |
-| `PACER_CAP_7D` | 90 | Ceiling for the weekly window, percent |
+| `PACER_CAP_5H` | 95 | Ceiling for the 5-hour window, percent |
+| `PACER_CAP_7D` | 95 | Ceiling for the weekly window, percent |
 | `PACER_TOLERANCE` | 5 | Points either side of the pace line counted as on pace |
 
 If the meter errors with "token rejected", run any `claude` command to refresh the login
